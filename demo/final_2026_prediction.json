@@ -1,0 +1,32 @@
+{
+  "r2": 0.9602,
+  "beta": {
+    "const": 3.3691,
+    "trend_norm": -6.6472,
+    "trend_sq": 0.5673,
+    "ssn_norm": -0.0031,
+    "co2_norm": 2.7096,
+    "volc_norm": 0.0368,
+    "cre_norm": 0.011
+  },
+  "ohc_2026_pred": 64.8,
+  "ohc_2020": 50.9,
+  "delta_2020_2026": 13.9,
+  "eei_0_700": 0.144,
+  "eei_total_estimate": 0.654,
+  "eei_mainstream": 0.92,
+  "gap": 0.266,
+  "co2_2026_ppm": 429.9,
+  "ssn_2026": 89,
+  "channels": [
+    "const",
+    "trend_norm",
+    "trend_sq",
+    "ssn_norm",
+    "co2_norm",
+    "volc_norm",
+    "cre_norm"
+  ],
+  "has_real_cre": false,
+  "has_deep_ocean": true
+}

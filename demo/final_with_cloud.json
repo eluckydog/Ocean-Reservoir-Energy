@@ -1,0 +1,10 @@
+{
+  "r2": 0.938,
+  "beta_cloud": -0.0849,
+  "ohc_2026": 52.6,
+  "eei_0_700": 0.017,
+  "eei_total": 0.079,
+  "gap_vs_mainstream": 0.841,
+  "cre_source": "NASA POWER (real satellite, equator)",
+  "model_r2_cera_era": 0.938
+}
